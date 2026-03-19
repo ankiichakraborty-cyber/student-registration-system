@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Registration System</h1>
+    <p>Add, edit and manage student records easily</p>
+</header>
+
+<div class="container">
+
+    <!-- FORM -->
+    <div class="form-section">
+        <h2>Register Student</h2>
+
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="studentId" placeholder="Student ID">
+        <input type="email" id="email" placeholder="Email ID">
+        <!-- <input type="text" id="contact" placeholder="Contact Number" > -->
+<input type="text"  id="contact" placeholder="Contact Number" maxlength="10" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+
+        <button onclick="validateMobileNum();addStudent()">Add Student</button>
+    </div>
+
+    <!-- DISPLAY -->
+    <div class="display-section">
+    <h2>Student Records</h2>
+    <div id="studentList"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
